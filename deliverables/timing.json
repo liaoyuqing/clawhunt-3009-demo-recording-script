@@ -1,0 +1,58 @@
+{
+  "recorded_at": "2026-12-09T15:59:24Z",
+  "viewport": {
+    "width": 720,
+    "height": 1280
+  },
+  "fps": 30,
+  "clips": [
+    {
+      "sequence": 1,
+      "shot": "登录与认证",
+      "file": "build/clips/shot01.mp4",
+      "duration_sec": 24.1
+    },
+    {
+      "sequence": 2,
+      "shot": "浏览资源大厅与发布供需",
+      "file": "build/clips/shot02.mp4",
+      "duration_sec": 30.1
+    },
+    {
+      "sequence": 3,
+      "shot": "资源地图",
+      "file": "build/clips/shot03.mp4",
+      "duration_sec": 22.1
+    },
+    {
+      "sequence": 4,
+      "shot": "活动报名与电子票",
+      "file": "build/clips/shot04.mp4",
+      "duration_sec": 25.97
+    },
+    {
+      "sequence": 5,
+      "shot": "会员动态",
+      "file": "build/clips/shot05.mp4",
+      "duration_sec": 22.1
+    },
+    {
+      "sequence": 6,
+      "shot": "管家对话",
+      "file": "build/clips/shot06.mp4",
+      "duration_sec": 26.0
+    }
+  ],
+  "total_sec": 150.37,
+  "video": {
+    "path": "deliverables/sample-demo.mp4",
+    "duration_sec": 150.366,
+    "width": 720,
+    "height": 1280,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "bitrate_kbps": 314.1,
+    "size_bytes": 5904397,
+    "has_audio": false
+  }
+}

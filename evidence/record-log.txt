@@ -1,0 +1,7 @@
+shot 1  登录与认证  target=24.0s  clip=24.10s  trimmed=2.77s
+shot 2  浏览资源大厅与发布供需  target=30.0s  clip=30.10s  trimmed=3.93s
+shot 3  资源地图  target=22.0s  clip=22.10s  trimmed=0.47s
+shot 4  活动报名与电子票  target=26.0s  clip=25.97s  trimmed=0.00s
+shot 5  会员动态  target=22.0s  clip=22.10s  trimmed=4.07s
+shot 6  管家对话  target=26.0s  clip=26.00s  trimmed=0.00s
+total=150.37s  720x1280  h264  0.31 Mbps  5.6 MB

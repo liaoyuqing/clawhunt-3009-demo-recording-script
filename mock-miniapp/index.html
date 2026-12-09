@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>会员空间 · 功能演示（虚构数据）</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage">
+  <div class="phone" id="phone">
+
+    <div class="sbar">
+      <span class="sbar-time">9:41</span>
+      <span class="sbar-tag">演示数据 · 全部虚构</span>
+      <span class="sbar-sys">5G 88%</span>
+    </div>
+
+    <div class="navbar">
+      <span class="nav-back" id="nav-back">‹</span>
+      <span class="nav-title" id="nav-title">会员空间</span>
+      <span class="nav-more">···</span>
+    </div>
+
+    <div class="screens">
+
+      <!-- 镜头 1 登录 -->
+      <section class="screen active" id="s-login">
+        <div class="login-brand">
+          <div class="logo">会</div>
+          <h1>会员空间</h1>
+          <p>产业资源连接平台 · 会员端</p>
+        </div>
+        <div class="card login-card">
+          <div class="fld-label">账号</div>
+          <div class="fld"><input class="ipt" id="login-acct" value="T-1002" readonly></div>
+          <div class="fld-label">短信验证码</div>
+          <div class="code-row">
+            <div class="code-box" id="cb-0"></div>
+            <div class="code-box" id="cb-1"></div>
+            <div class="code-box" id="cb-2"></div>
+            <div class="code-box" id="cb-3"></div>
+            <button class="btn btn-weak" id="btn-code">获取验证码</button>
+          </div>
+          <button class="btn btn-primary btn-lg" id="btn-login">登 录</button>
+          <p class="hint">演示环境使用虚构测试账号 T-1002，不涉及真实会员信息。</p>
+        </div>
+        <div class="login-foot">会员空间平台 · 演示环境</div>
+      </section>
+
+      <!-- 镜头 1 认证通过 -->
+      <section class="screen" id="s-login-ok">
+        <div class="ok-wrap">
+          <div class="ok-icon">✓</div>
+          <h2>认证通过</h2>
+          <p class="ok-sub">已进入会员空间</p>
+          <div class="card info-list">
+            <div class="row"><span>会员企业</span><b>青禾文创</b></div>
+            <div class="row"><span>会员等级</span><b>金卡会员</b></div>
+            <div class="row"><span>所属园区</span><b>滨江园区</b></div>
+            <div class="row"><span>有效期至</span><b>2026-12-31</b></div>
+          </div>
+          <button class="btn btn-primary btn-lg" id="btn-enter">进入资源大厅</button>
+        </div>
+      </section>
+
+      <!-- 镜头 2 资源大厅 -->
+      <section class="screen" id="s-hall">
+        <div class="searchbar"><span class="ico-search"></span>搜索资源 / 供需 / 会员企业</div>
+        <div class="chips" id="hall-chips">
+          <span class="chip active" id="chip-all">全部</span>
+          <span class="chip" id="chip-room">空间</span>
+          <span class="chip" id="chip-dev">设备</span>
+          <span class="chip" id="chip-svc">服务</span>
+          <span class="chip" id="chip-ch">渠道</span>
+          <span class="chip" id="chip-cnt">内容</span>
+        </div>
+        <div class="statbar">在库资源 <b>128</b> 条 · 本周新增 <b>12</b> 条 · 待对接供需 <b>36</b> 条</div>
+
+        <div class="res-card" id="res-1" data-cat="room">
+          <div class="res-head"><span class="res-title">300㎡ 多功能路演厅</span><span class="tag tag-room">空间</span></div>
+          <div class="res-meta">青禾文创 · 滨江园区 A 座 2F</div>
+          <div class="res-desc">可容纳 120 人，含 P2.5 LED 屏、双通道同传与签到闸机，半天起订。</div>
+          <div class="res-foot"><span class="pill">剩余档期 6 天</span><span class="pill">半天起订</span><span class="res-link">查看详情</span></div>
+        </div>
+
+        <div class="res-card" id="res-2" data-cat="svc">
+          <div class="res-head"><span class="res-title">工业设计打样服务</span><span class="tag tag-svc">服务</span></div>
+          <div class="res-meta">屿川精工 · 滨江园区 B 座 1F</div>
+          <div class="res-desc">手板与结构件小批量打样，3 天交付，已完成 24 家会员企业的打样需求。</div>
+          <div class="res-foot"><span class="pill">3 天交付</span><span class="pill">小批量</span><span class="res-link">查看详情</span></div>
+        </div>
+
+        <div class="res-card" id="res-3" data-cat="ch">
+          <div class="res-head"><span class="res-title">长三角渠道分销</span><span class="tag tag-ch">渠道</span></div>
+          <div class="res-meta">拾锦供应链 · 城西园区 C 座 3F</div>
+          <div class="res-desc">覆盖 17 个城市的商超与便利店渠道，可按品类做区域试点。</div>
+          <div class="res-foot"><span class="pill">覆盖 17 城</span><span class="pill">区域试点</span><span class="res-link">查看详情</span></div>
+        </div>
+
+        <div class="res-card" id="res-4" data-cat="dev">
+          <div class="res-head"><span class="res-title">4K 直播导播设备</span><span class="tag tag-dev">设备</span></div>
+          <div class="res-meta">星野会展 · 滨江园区 A 座 1F</div>
+          <div class="res-desc">含 6 机位切换台、无线图传与 2 名技术员，支持活动日租赁。</div>
+          <div class="res-foot"><span class="pill">按日租赁</span><span class="pill">含技术员</span><span class="res-link">查看详情</span></div>
+        </div>
+
+        <div class="res-card" id="res-5" data-cat="svc">
+          <div class="res-head"><span class="res-title">品牌视觉年度托管</span><span class="tag tag-svc">服务</span></div>
+          <div class="res-meta">木白空间 · 城西园区 C 座 5F</div>
+          <div class="res-desc">年度 12 期视觉交付，含主视觉、物料与社媒模板，按月评审。</div>
+          <div class="res-foot"><span class="pill">年度 12 期</span><span class="pill">按月评审</span><span class="res-link">查看详情</span></div>
+        </div>
+
+        <div class="pub-result" id="pub-result">
+          <div class="pr-head">我的供需 · 匹配中</div>
+          <div class="pr-title">寻找 300 人以上年会场地</div>
+          <div class="pr-meta">已匹配 <b>3</b> 条资源 · 对接人：小舟管家</div>
+        </div>
+
+        <button class="fab" id="fab-publish">＋ 发布供需</button>
+      </section>
+
+      <!-- 镜头 3 资源地图 -->
+      <section class="screen" id="s-map">
+        <div class="chips">
+          <span class="chip active" id="map-chip-1">滨江园区</span>
+          <span class="chip" id="map-chip-2">城西园区</span>
+          <span class="chip" id="map-chip-3">全部园区</span>
+        </div>
+        <div class="map">
+          <div class="map-grid"></div>
+          <div class="road r-h"></div>
+          <div class="road r-v"></div>
+          <div class="block b1"></div>
+          <div class="block b2"></div>
+          <div class="block b3"></div>
+          <div class="pin pin-room p1" id="pin-1"><span>1</span></div>
+          <div class="pin pin-svc p2" id="pin-2"><span>2</span></div>
+          <div class="pin pin-dev p3" id="pin-3"><span>3</span></div>
+          <div class="pin pin-svc p4" id="pin-4"><span>4</span></div>
+          <div class="pin pin-ch p5" id="pin-5"><span>5</span></div>
+        </div>
+        <div class="map-legend">
+          <span><i class="lg lg-room"></i>空间</span>
+          <span><i class="lg lg-dev"></i>设备</span>
+          <span><i class="lg lg-svc"></i>服务</span>
+          <span><i class="lg lg-ch"></i>渠道</span>
+        </div>
+        <div class="map-hint" id="map-hint">点击点位查看资源位置、可预约时段与会员企业</div>
+        <div class="map-card" id="map-card">
+          <div class="mc-head"><span class="res-title">屿川精工 · 打样车间</span><span class="tag tag-svc">服务</span></div>
+          <div class="res-meta">直线距离 320 米 · 步行 5 分钟 · 滨江园区 B 座 1F</div>
+          <div class="res-desc">可预约时段：12-16 14:00、12-17 10:30、12-18 15:00</div>
+          <div class="mc-foot"><span class="pill">小批量打样</span><button class="btn btn-primary btn-sm" id="btn-book">预约参观</button></div>
+        </div>
+      </section>
+
+      <!-- 镜头 4 活动与电子票 -->
+      <section class="screen" id="s-event">
+        <div class="seg">
+          <span class="seg-item active">近期活动</span>
+          <span class="seg-item">已报名</span>
+          <span class="seg-item">全部</span>
+        </div>
+        <div class="evt-card" id="evt-1">
+          <div class="evt-date"><b>12-18</b><span>周四</span></div>
+          <div class="evt-main">
+            <div class="evt-title">会员开放日 · 产业链对接</div>
+            <div class="evt-meta">14:00 · 滨江园区 A 座 3F 路演厅</div>
+            <div class="evt-tags"><span class="pill">剩余 12 席</span><span class="pill">已报名 8 家</span></div>
+          </div>
+        </div>
+        <div class="evt-card" id="evt-2">
+          <div class="evt-date"><b>12-20</b><span>周六</span></div>
+          <div class="evt-main">
+            <div class="evt-title">设计驱动增长 · 主题沙龙</div>
+            <div class="evt-meta">13:30 · 城西园区 C 座 3F 分享厅</div>
+            <div class="evt-tags"><span class="pill">剩余 5 席</span><span class="pill">闭门会</span></div>
+          </div>
+        </div>
+        <div class="evt-card dim" id="evt-3">
+          <div class="evt-date"><b>12-28</b><span>周日</span></div>
+          <div class="evt-main">
+            <div class="evt-title">年度会员大会</div>
+            <div class="evt-meta">09:30 · 线上 + 线下同步</div>
+            <div class="evt-tags"><span class="pill">已报满</span><span class="pill">全员</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="s-ticket">
+        <div class="ticket">
+          <div class="tk-head"><span>电子票</span><span class="tk-no" id="tk-no">EVT-2612-0007</span></div>
+          <div class="tk-title">会员开放日 · 产业链对接</div>
+          <div class="tk-meta">12-18 周四 14:00 · 滨江园区 A 座 3F 路演厅</div>
+          <div class="qr">
+            <i class="finder tl"></i><i class="finder tr"></i><i class="finder bl"></i>
+          </div>
+          <div class="tk-rows">
+            <div class="row"><span>参会人</span><b>周予安</b></div>
+            <div class="row"><span>会员企业</span><b>青禾文创</b></div>
+            <div class="row"><span>席位</span><b>A-12</b></div>
+            <div class="row"><span>票状态</span><b id="tk-state">待核销</b></div>
+          </div>
+          <p class="tk-tip">入场出示此票，一人一票，二维码为演示图案不可核销。</p>
+          <button class="btn btn-weak btn-lg" id="btn-checkin">模拟入场核销</button>
+        </div>
+      </section>
+
+      <!-- 镜头 5 会员动态 -->
+      <section class="screen" id="s-feed">
+        <div class="seg">
+          <span class="seg-item active">推荐</span>
+          <span class="seg-item">关注</span>
+          <span class="seg-item">园区</span>
+        </div>
+        <div class="post" id="post-1">
+          <div class="post-head">
+            <div class="avatar av-a">青</div>
+            <div class="post-who"><div class="post-name">青禾文创</div><div class="post-time">12 分钟前 · 滨江园区</div></div>
+            <span class="tag tag-room">空间</span>
+          </div>
+          <div class="post-body">路演厅下月档期已开放，12-19 至 12-24 可订；会员企业预订半天起，含签到闸机与同传设备。</div>
+          <div class="post-imgs"><span class="ph ph-1">路演厅实景</span><span class="ph ph-2">档期表</span></div>
+          <div class="post-foot">
+            <span class="act act-like" id="like-1">赞 24</span>
+            <span class="act">评论 6</span>
+            <span class="act">转发 3</span>
+          </div>
+        </div>
+        <div class="post" id="post-2">
+          <div class="post-head">
+            <div class="avatar av-b">屿</div>
+            <div class="post-who"><div class="post-name">屿川精工</div><div class="post-time">1 小时前 · 滨江园区</div></div>
+            <span class="tag tag-svc">服务</span>
+          </div>
+          <div class="post-body">本周完成 4 家会员企业的小批量打样，平均交付 2.6 天；结构件公差按 0.05 毫米控制。</div>
+          <div class="post-imgs"><span class="ph ph-3">打样件</span><span class="ph ph-4">检测记录</span></div>
+          <div class="post-foot">
+            <span class="act">赞 18</span>
+            <span class="act">评论 4</span>
+            <span class="act">转发 1</span>
+          </div>
+        </div>
+        <div class="post" id="post-3">
+          <div class="post-head">
+            <div class="avatar av-c">木</div>
+            <div class="post-who"><div class="post-name">木白空间</div><div class="post-time">3 小时前 · 城西园区</div></div>
+            <span class="tag tag-svc">服务</span>
+          </div>
+          <div class="post-body">年度视觉托管第 9 期交付完成，本期含 3 套主视觉与 12 张社媒模板，会员可在资源大厅直接预约。</div>
+          <div class="post-foot">
+            <span class="act">赞 11</span>
+            <span class="act">评论 2</span>
+            <span class="act">转发 0</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 镜头 6 管家对话 -->
+      <section class="screen" id="s-butler">
+        <div class="chat" id="chat">
+          <div class="msg msg-bot"><div class="bubble">你好，我是会员管家小舟。找资源、约场地、报名活动都可以直接说。</div></div>
+          <div class="msg msg-user hidden" id="u1"><div class="bubble">帮我找 3 家能做工业设计打样的会员企业</div></div>
+          <div class="msg msg-bot hidden" id="typing"><div class="bubble typing"><i></i><i></i><i></i></div></div>
+          <div class="msg msg-bot hidden" id="bot-1">
+            <div class="bubble">已筛出 3 家，均在园区 5 公里内，支持小批量打样：</div>
+            <div class="mini-cards">
+              <div class="mini"><b>屿川精工</b><span>3 天交付 · 320 米</span><em>发起对接</em></div>
+              <div class="mini"><b>朗岳设计</b><span>5 天交付 · 1.2 公里</span><em>发起对接</em></div>
+              <div class="mini"><b>和序数据</b><span>7 天交付 · 2.4 公里</span><em>发起对接</em></div>
+            </div>
+          </div>
+          <div class="msg msg-user hidden" id="u2"><div class="bubble">顺便看下我下周的活动</div></div>
+          <div class="msg msg-bot hidden" id="bot-2">
+            <div class="bubble">下周 2 场：12-18 会员开放日（已报名，席位 A-12）；12-20 设计驱动增长沙龙（可报名，剩余 5 席）。</div>
+          </div>
+          <div class="msg msg-user hidden" id="u3"><div class="bubble">帮我约屿川精工周三下午对接</div></div>
+          <div class="msg msg-bot hidden" id="bot-3">
+            <div class="bubble">已向屿川精工发出对接邀请：周三 14:00，滨江园区 B 座 1F。对方确认后会推送提醒。</div>
+          </div>
+        </div>
+        <div class="chat-input">
+          <span class="ci-text" id="chat-input">帮我约屿川精工周三下午对接</span>
+          <button class="btn-send" id="btn-send">发送</button>
+        </div>
+      </section>
+
+    </div>
+
+    <nav class="tabbar" id="tabbar">
+      <div class="tab active" id="tab-hall" data-screen="s-hall">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>资源</span>
+      </div>
+      <div class="tab" id="tab-map" data-screen="s-map">
+        <svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <span>地图</span>
+      </div>
+      <div class="tab" id="tab-event" data-screen="s-event">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+        <span>活动</span>
+      </div>
+      <div class="tab" id="tab-feed" data-screen="s-feed">
+        <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H8l-4 2 1.2-4.2A8 8 0 1 1 21 12z"/></svg>
+        <span>动态</span>
+      </div>
+      <div class="tab" id="tab-butler" data-screen="s-butler">
+        <svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 13h.01M15 13h.01"/></svg>
+        <span>管家</span>
+      </div>
+    </nav>
+
+    <div class="capbar">
+      <span class="cap-idx" id="cap-idx">1 / 6</span>
+      <span class="cap-text" id="cap-text">演示数据，全部虚构。</span>
+    </div>
+
+    <div class="mask" id="mask">
+      <div class="sheet" id="sheet-res">
+        <div class="sheet-head"><span>资源详情</span><span class="sheet-close" data-close="1">×</span></div>
+        <div class="sheet-title">300㎡ 多功能路演厅</div>
+        <div class="sheet-meta">青禾文创 · 滨江园区 A 座 2F</div>
+        <div class="kv"><span>面积</span><b>300 平方米</b></div>
+        <div class="kv"><span>容纳</span><b>120 人（课桌式）</b></div>
+        <div class="kv"><span>设备</span><b>P2.5 LED 屏 / 双通道同传</b></div>
+        <div class="kv"><span>档期</span><b>12-19 至 12-24 可订</b></div>
+        <div class="kv"><span>会员价</span><b>8600 元 / 半天</b></div>
+        <button class="btn btn-primary btn-lg" id="btn-hold">预约看场</button>
+      </div>
+
+      <div class="sheet" id="sheet-publish">
+        <div class="sheet-head"><span>发布供需</span><span class="sheet-close" data-close="1">×</span></div>
+        <div class="fld-label">类型</div>
+        <div class="chips"><span class="chip" id="pub-t1">资源供给</span><span class="chip active" id="pub-t2">需求对接</span></div>
+        <div class="fld-label">标题</div>
+        <div class="fld"><input class="ipt" id="pub-title" value="寻找 300 人以上年会场地" readonly></div>
+        <div class="fld-label">说明</div>
+        <div class="fld"><textarea class="ipt ta" id="pub-desc" readonly>12 月 28 日年会，需 300 人以上场地，含餐饮与停车，预算可谈。</textarea></div>
+        <div class="kv"><span>期望对接</span><b>3 家会员企业</b></div>
+        <div class="kv"><span>可见范围</span><b>滨江园区 + 城西园区</b></div>
+        <button class="btn btn-primary btn-lg" id="btn-submit-pub">提交并智能匹配</button>
+      </div>
+
+      <div class="sheet" id="sheet-evt">
+        <div class="sheet-head"><span>活动详情</span><span class="sheet-close" data-close="1">×</span></div>
+        <div class="sheet-title">会员开放日 · 产业链对接</div>
+        <div class="sheet-meta">12-18 周四 14:00 · 滨江园区 A 座 3F 路演厅</div>
+        <div class="kv"><span>14:00</span><b>签到与自由交流</b></div>
+        <div class="kv"><span>14:30</span><b>6 家会员企业路演</b></div>
+        <div class="kv"><span>16:00</span><b>一对一供需对接</b></div>
+        <div class="kv"><span>席位</span><b>A-11 / A-12 / A-13 可选</b></div>
+        <button class="btn btn-primary btn-lg" id="btn-signup">立即报名</button>
+      </div>
+    </div>
+
+    <div class="toast" id="toast">发布成功</div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

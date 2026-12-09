@@ -1,0 +1,7 @@
+build/
+tmp_shots/
+tmp_frames/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
