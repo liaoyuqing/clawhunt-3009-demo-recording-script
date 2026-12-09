@@ -56,7 +56,7 @@
 
 ## 五、环境与复现
 
-环境：Python 3.11（实测 3.11.9）、ffmpeg/ffprobe（实测 ffmpeg N-126574）、Playwright 1.40+ 与 chromium。
+环境：Python 3.11.9、Playwright 1.64.1 + Chromium 156.0.8078.4（playwright chromium revision 1248）、ffmpeg/ffprobe N-126574。版本钉死在 `requirements.txt`（`==`），浏览器与 ffmpeg 的实测版本见 `evidence/env.txt`。
 
 ```
 python -m venv .venv
@@ -75,6 +75,8 @@ python -m pytest -q                # 14 条断言
 ```
 
 不重录、只按现有样片重算时长与证据：`python scripts\record_demo.py --probe-only`。
+
+离线核验交付件（不装浏览器、不联网、不重录）：`python scripts\verify_artifacts.py`，输出 `SHA256 MATCH 5/5` 与 `OK: artifacts verified offline`，退出码 0。
 
 ## 六、测试断言什么
 
