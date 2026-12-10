@@ -78,6 +78,8 @@ python -m pytest -q                # 14 条断言
 
 离线核验交付件（不装浏览器、不联网、不重录）：`python scripts\verify_artifacts.py`，输出 `SHA256 MATCH 5/5` 与 `OK: artifacts verified offline`，退出码 0。
 
+纯标准库确定性自检（不联网、不调用 ffmpeg / playwright、零第三方依赖）：`python scripts\selftest_offline.py`，输出 8 行 `PASS` 与 `RESULT: OFFLINE SELFTEST PASSED (checks=8)`，退出码 0；实测输出见 `evidence/selftest-offline.txt`。
+
 ## 六、测试断言什么
 
 `tests/test_demo_script.py` 共 14 条：

@@ -1,0 +1,9 @@
+PASS shot_count shots=6
+PASS duration_sum sum=150.37 timing_total=150.37 delta=0.0000
+PASS shot_fields shots=6 empty_fields=0 md_bytes=3866
+PASS cues_match_csv rows=6 mismatched=0
+PASS csv_shape rows=6 columns=6
+PASS sha256_sums files=5 mismatched=0
+PASS docx_open entries=17 document_xml=47060B
+PASS docx_heading2 heading2_marks=6
+RESULT: OFFLINE SELFTEST PASSED (checks=8)
